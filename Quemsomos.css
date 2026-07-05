@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arsenal SC", sans-serif;
+}
+
+header {
+    background: #ffffff;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+    width: 100%;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #444;
+}
+
+.logo img {
+    width: 100px;
+    height: 100px;
+    transition: 0.2s;
+}
+
+.logo img:hover{
+    transform: translateY(-3px);
+}
+
+.menu ul {
+    display: flex;
+    list-style: none; 
+    gap: 30px;        
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase; 
+}
+
+.icones-topo i {
+    margin-left: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.icones-topo i:hover {
+    color: #7b89d6;
+}
+
+
+.banner {
+    background: linear-gradient(to right, #6579FF , #909ada, #8f98d8);
+    padding: 100px;
+    color: white;
+    width: 100%;
+}
+
+.banner-texto h1 {
+    font-size: 100px;
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 2px 0 0 black;
+}
+
+.botao-banner {
+    display: inline-block;
+    background-color: #6579FF;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 4px;
+    box-shadow: 0 4px 6px rgba(37, 17, 73, 0.6);
+}
+
+
+.historia {
+    background-color: #f7f9fc;
+    margin-bottom: 2%;
+    display: grid;
+    grid-template-columns: 15% 70% 15%;
+    padding: 60px 0;
+}
+
+
+.historia{
+    grid-column: 2;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.logo{
+  grid-column: 2;
+    align-items: center;
+    text-align: center;
+}
+
+.historia h3{
+  grid-column: 2;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.historia .texto{
+  grid-column: 2;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.historia img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 15px;
+}
+
+.historia h3 {
+    font-size: 60px;
+    color: #7D88D0;
+}
+
+.texto p {
+    margin-top: 30px;
+    font-size: 18px;
+    font-weight: 500;
+    color: black;
+    line-height: 1.6;
+}
+
+
+.qualidades {
+    background-color: #f7f9fc;
+    margin-bottom: 5%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 15% 70% 15%;
+    padding: 50px 0;
+}
+
+.qualidades-conteudo {
+    display: grid;
+    grid-column: 2; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 40px;
+}
+
+.item-qualidades {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    text-align: center;     
+}
+
+
+.roxo {
+    background-color: #7989ec;
+    border-radius: 50%;
+    width: 90px;        
+    height: 90px;       
+    display: grid;      
+    align-items: center; 
+    margin-bottom: 15px;
+}
+
+
+.item-qualidades i {
+    font-size: 35px; 
+    color: #252f8f; 
+}
+
+.item-qualidades h3 {
+    font-size: 18px;
+    color: #5a67d8;
+}
+
+
+.textinho {
+    display: grid;
+    grid-template-columns: 20% 60% 20%; 
+    width: 100%;
+    padding: 20px 0;
+}
+
+.info {
+    grid-column: 2; 
+}
+
+.info p {
+    text-align: center;
+    color: #333;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.ver-produtos{
+    display: flex;
+    justify-content: center;
+}
+.botao-produtos {
+    display: inline-block;
+    background-color: #6579FF;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 50px;
+    margin-bottom: 40px;
+    transition: 0.2s;
+    box-shadow: 0 4px 6px rgba(37, 17, 73, 0.6);
+}
+
+.botao-produtos:hover{
+    transform: translateY(-3px);
+}
+
+
+
+
+footer {
+    background-color: #7b89d6;
+    color: white;
+    padding: 40px 15% 15px 15%; 
+    width: 100%;
+}
+
+.rodape-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding-bottom: 30px;
+   
+}
+
+footer h5 {
+    margin-bottom: 15px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+footer p {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.pagamentos {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 25px 0;
+}
+
+.pagamentos img {
+    width: 45px;
+}
+
+.redes-sociais i {
+    font-size: 20px;
+    margin-right: 12px;
+    cursor: pointer;
+}
+
+.rodape-dados {
+    text-align: center;
+    padding-top: 15px;
+    font-size: 11px;
+    opacity: 0.8;
+}
+
+.icones-topo a > i{
+    text-decoration: none;
+    color: #000000;
+
+}

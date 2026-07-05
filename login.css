@@ -1,0 +1,314 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arsenal SC", sans-serif;
+}
+
+header {
+    background: #ffffff;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+    width: 100%;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #444;
+}
+
+.logo img {
+    width: 100px;
+    height: 100px;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.icones-topo i {
+    margin-left: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.icones-topo i:hover {
+    color: #7b89d6;
+}
+
+
+.banner {
+    background: linear-gradient(to right, #6579FF, #909ada, #8f98d8);
+    padding: 100px;
+    color: white;
+    width: 100%;
+}
+
+.banner-texto h1 {
+    font-size: 100px;
+    margin-bottom: 20px;
+    text-align: center;
+    text-shadow: 2px 2px 2px black;
+}
+
+.botao-banner {
+    display: inline-block;
+    background-color: #6579FF;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 4px;
+    box-shadow: 0 4px 6px rgba(37, 17, 73, 0.6);
+    transition: 0.2s;
+}
+
+.botao-banner:hover {
+    transform: translateY(-3px);
+}
+
+.logar {
+    background-color: #f7f9fc;
+    padding: 50px 15%;
+    width: 100%;
+    margin-bottom: 5%;
+}
+
+
+.logar {
+    background-color:  #6579FF;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.logar h2 {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-size: 70px;
+    margin-bottom: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    text-shadow:   2px 2px 2px black;
+}
+
+.logar h2>span {
+    color: #7D88D0;
+}
+
+.logar p {
+    color: #858585;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.titulo-secao {
+    text-align: justify;
+    padding-left: 40px;
+    margin: 40px 0 20px 0;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #222;
+}
+
+.container-login {
+    background-color: #ffffff;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.card-login {
+    background-color: #f4f6fc;
+    width: 650px;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+.card-login h2 {
+    font-family: 'Arsenal SC', sans-serif;
+    color: #000000;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    font-weight: 700;
+    text-align: center;
+}
+
+
+.grupo-input {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-input label {
+    font-family: 'Arsenal SC', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+    color: #333333;
+    margin-bottom: 8px;
+}
+
+
+
+
+.input-icone {
+    background-color: #ffffff;
+    border: 1px solid #b0bec5;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+}
+
+
+.input-icone i {
+    color: #757575;
+    margin-right: 15px;
+    font-size: 1.1rem;
+    width: 20px;
+    text-align: center;
+}
+
+
+.input-icone input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 1rem;
+    color: #333333;
+}
+
+
+.input-icone input::placeholder {
+    color: #9e9e9e;
+}
+
+
+.entrar{
+    display: flex;
+    justify-content: center;
+
+}
+
+
+.entrar button {
+    background-color: #7986cb;
+    color: #ffffff;
+    border: none;
+    padding: 12px 50px;
+    font-family: 'Arsenal SC', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+    transition: 0.2s;
+}
+
+
+.entrar button:hover {
+    transform: translateY(-3px);
+}
+
+.entrar button > a{
+    text-decoration: none;
+    color: white;
+}
+
+
+.imagem img{
+    width: 90px;
+    margin-left: 40%;
+}
+footer {
+    background-color: #7b89d6;
+    color: white;
+    padding: 40px 15% 15px 15%;
+    width: 100%;
+}
+
+.rodape-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 30px;
+
+}
+
+footer h5 {
+    margin-bottom: 15px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+footer p {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.pagamentos {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 25px 0;
+}
+
+.pagamentos img {
+    width: 45px;
+}
+
+.redes-sociais i {
+    font-size: 20px;
+    margin-right: 12px;
+    cursor: pointer;
+}
+
+.rodape-dados {
+    text-align: center;
+    padding-top: 15px;
+    font-size: 11px;
+    opacity: 0.8;
+}
+
+.icones-topo a > i{
+    text-decoration: none;
+    color: #000000;
+
+}

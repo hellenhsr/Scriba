@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="cadastro.css" />
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arsenal+SC:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Scriba</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="menu">
+        <div class="logo">
+          <img src="logo.png" alt="Logo Scriba" />
+          <h1>SCRIBA</h1>
+        </div>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="Quemsomos.html">Quem Somos</a></li>
+          <li><a href="Livros.html">Livros</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+        <div class="icones-topo">
+          <a href="busca.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+          <a href="cadastro.html"><i class="fa-regular fa-user"></i></a>
+          <a href="pedidos.html"><i class="fa-solid fa-cart-shopping"></i></a>
+          <a href="login.html" class="login"><i class="fa-regular fa-circle-user"></i></a>
+        </div>
+      </div>
+    </header>
+
+    <section class="banner">
+      <div class="banner-conteudo">
+        <div class="banner-texto">
+          <h1>CADASTRO</h1>
+        </div>
+      </div>
+    </section>
+
+    <main class="container-cadastro">
+    <div class="card-cadastro">
+        <h2>Crie sua Conta</h2>
+
+        <form action="" method="">
+            
+            <div class="grupo-input">
+                <label for="nome">Nome completo:</label>
+                <div class="input-icone">
+                    <i class="fa-regular fa-user"></i>
+                    <input type="text"  placeholder="Nome" required>
+                </div>
+            </div>
+
+            <div class="grupo-input">
+                <label for="cpf">CPF:</label>
+                <div class="input-icone">
+                    <i class="fa-regular fa-address-card"></i>
+                    <input type="text"  placeholder="xxx.xxx.xxx-xx" required>
+                </div>
+            </div>
+
+            <div class="grupo-input">
+                <label for="email">Email:</label>
+                <div class="input-icone">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input type="email" placeholder="exemplo@gmail.com.br" required>
+                </div>
+            </div>
+
+            <div class="grupo-input">
+                <label for="senha">Senha:</label>
+                <div class="input-icone">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" id="senha" placeholder="*************" required>
+                </div>
+            </div>
+
+            <div class="grupo-input">
+                <label for="conf-senha">Confirmar senha:</label>
+                <div class="input-icone">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password"  placeholder="*************" required>
+                </div>
+            </div>
+
+            <div class="grupo-input">
+                <label for="telefone">Telefone:</label>
+                <div class="input-icone">
+                    <i class="fa-solid fa-phone"></i>
+                    <input type="tel" placeholder="(00)00000-0000">
+                </div>
+            </div>
+
+            <div class="botoes">
+              <button type="submit" class="cadastrar">
+                <a href="index.html">CADASTRA-SE &rarr;</a>
+            </button>
+
+            <button type="" class="logar">
+             <a href="login.html"> JÁ POSSUI CONTA? &rarr;</a>
+          </button>
+
+            </div>
+           
+        </form>
+    </div>
+</main>
+
+    <footer>
+      <div class="rodape-grid">
+        <div>
+          <h5>INSTITUCIONAL</h5>
+          <p><a href="#">Quem Somos</a></p>
+          <p><a href="#">Início</a></p>
+          <p><a href="#">Livros/Categorias</a></p>
+          <p><a href="#">Novidades e Promoções</a></p>
+        </div>
+        <div>
+          <h5>AJUDA</h5>
+          <p><a href="#">Fale Conosco / Contato</a></p>
+          <p><a href="#">Central de Ajuda</a></p>
+          <p><a href="#">Trocas e Devoluções</a></p>
+          <p><a href="#">Entregas</a></p>
+        </div>
+        <div>
+          <h5>CONTA</h5>
+          <p><a href="#">Cadastre-se</a></p>
+          <p><a href="#">Meus Pedidos</a></p>
+        </div>
+        <div>
+          <h5>SIGA-NOS</h5>
+          <div class="redes-sociais">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-youtube"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="pagamentos">
+        <span><img src="./imagens/Visa.png" alt="Visa" /></span>
+        <span><img src="./imagens/MasterCard.png" alt="MasterCard" /></span>
+        <span><img src="./imagens/Hiper.png" alt="Hiper" /></span>
+        <span><img src="./imagens/boleto.png" alt="Boleto" /></span>
+        <span><img src="./imagens/itau.png" alt="Itaú" /></span>
+        <span><img src="./imagens/hipercard.png" alt="Hipercard" /></span>
+        <span><img src="./imagens/bradesco.png" alt="Bradesco" /></span>
+        <span><img src="./imagens/elo.png" alt="Elo" /></span>
+        <span
+          ><img src="./imagens/bancodobrasil.png" alt="Banco do Brasil"
+        /></span>
+      </div>
+
+      <div class="rodape-dados">
+        <p>
+          © 2026 Scriba. Todos os direitos reservados. CNPJ: 00.000.000/0000-00
+          | Avenida dos Kiwis, nº 0000 - Centro, Minas Gerais/MG - CEP:
+          00000-000
+        </p>
+        <p>Atendimento: contato@scriba.com.br</p>
+      </div>
+    </footer>
+  </body>
+</html>
